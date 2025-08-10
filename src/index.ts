@@ -21,6 +21,26 @@ async function generatePdf(): Promise<void> {
   <body>
     <h1>Hello, PDF</h1>
     <p>これは Puppeteer で HTML 文字列から生成した PDF です。</p>
+    <p>こんにちは（日本語）</p>
+    <p>Hello（英語）</p>
+    <p>你好（中国語・簡体字）</p>
+    <p>您好（中国語・繁体字）</p>
+    <p>Hola（スペイン語）</p>
+    <p>Bonjour（フランス語）</p>
+    <p>Guten Tag（ドイツ語）</p>
+    <p>Здравствуйте（ロシア語）</p>
+    <p>Olá（ポルトガル語）</p>
+    <p>Ciao（イタリア語）</p>
+    <p>안녕하세요（韓国語）</p>
+    <p>مرحباً（アラビア語）</p>
+    <p>नमस्ते（ヒンディー語）</p>
+    <p>สวัสดี（タイ語）</p>
+    <p>Xin chào（ベトナム語）</p>
+    <p>Halo（インドネシア語）</p>
+    <p>Merhaba（トルコ語）</p>
+    <p>Hallo（オランダ語）</p>
+    <p>Γειά σας（ギリシャ語）</p>
+    <p>Hej（スウェーデン語）</p>
     <div class="box">
       出力先: <code>${outputPath}</code>
     </div>
